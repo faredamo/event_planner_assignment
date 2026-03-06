@@ -1,9 +1,7 @@
 from django.contrib import admin
-from django.urls import path
-from core.views import home_view, about_view
+from django.urls import path, include
 urlpatterns = [
     path('admin/', admin.site.urls),
-    path('', home_view), 
-    path('about/', about_view), 
+    path('events/', include('core.urls')),
 ]
 
